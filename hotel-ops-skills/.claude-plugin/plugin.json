@@ -1,0 +1,12 @@
+{
+  "name": "hotel-ops-skills",
+  "version": "1.0.0",
+  "description": "6 skills for hotel operations: weekly ops reports, forecast accuracy, root-cause Pareto, safety stock, difficult workplace conversations, and professional communication",
+  "author": {
+    "name": "razackabbu1998",
+    "url": "https://github.com/razackabbu1998"
+  },
+  "repository": "https://github.com/razackabbu1998/hotel-ops-skills",
+  "license": "MIT",
+  "keywords": ["hotel", "operations", "reporting", "forecasting", "inventory", "communication"]
+}
