@@ -1,0 +1,20 @@
+{
+  "name": "razack-hotel-ops-skills",
+  "owner": {
+    "name": "razackabbu1998",
+    "url": "https://github.com/razackabbu1998"
+  },
+  "metadata": {
+    "description": "A small set of operations and communication skills for hotel teams",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "hotel-ops-skills",
+      "description": "6 skills for hotel operations: weekly ops reports, forecast accuracy, root-cause Pareto, safety stock, difficult workplace conversations, and professional communication",
+      "source": "./hotel-ops-skills",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}
